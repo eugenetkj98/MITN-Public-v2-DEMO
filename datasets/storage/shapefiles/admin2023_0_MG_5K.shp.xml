@@ -1,0 +1,183 @@
+<metadata xml:lang="en"><Esri><CreaDate>20230412</CreaDate><CreaTime>14003300</CreaTime><ArcGISFormat>1.0</ArcGISFormat><SyncOnce>FALSE</SyncOnce><DataProperties><itemProps><itemName Sync="TRUE">admin2023_0_MG_5K</itemName><nativeExtBox><westBL Sync="TRUE">-180.000000</westBL><eastBL Sync="TRUE">180.000000</eastBL><southBL Sync="TRUE">-90.000000</southBL><northBL Sync="TRUE">83.625000</northBL><exTypeCode Sync="TRUE">1</exTypeCode></nativeExtBox><itemSize Sync="TRUE">3.825</itemSize><itemLocation><linkage Sync="TRUE">file://\\ICT1286\C$\Jen\MAP_Admin\MAP_Admin_2023\MG_Alignment\07_Dump_back_from_rds\admin2023_0_MG_5K.shp</linkage><protocol Sync="TRUE">Local Area Network</protocol></itemLocation><imsContentType Sync="TRUE">002</imsContentType></itemProps><coordRef><type Sync="TRUE">Geographic</type><geogcsn Sync="TRUE">GCS_WGS_1984</geogcsn><csUnits Sync="TRUE">Angular Unit: Degree (0.017453)</csUnits><peXml Sync="TRUE">&lt;GeographicCoordinateSystem xsi:type='typens:GeographicCoordinateSystem' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xs='http://www.w3.org/2001/XMLSchema' xmlns:typens='http://www.esri.com/schemas/ArcGIS/10.8'&gt;&lt;WKT&gt;GEOGCS[&amp;quot;GCS_WGS_1984&amp;quot;,DATUM[&amp;quot;D_WGS_1984&amp;quot;,SPHEROID[&amp;quot;WGS_1984&amp;quot;,6378137.0,298.257223563]],PRIMEM[&amp;quot;Greenwich&amp;quot;,0.0],UNIT[&amp;quot;Degree&amp;quot;,0.0174532925199433],AUTHORITY[&amp;quot;EPSG&amp;quot;,4326]]&lt;/WKT&gt;&lt;XOrigin&gt;-400&lt;/XOrigin&gt;&lt;YOrigin&gt;-400&lt;/YOrigin&gt;&lt;XYScale&gt;11258999068426.238&lt;/XYScale&gt;&lt;ZOrigin&gt;-100000&lt;/ZOrigin&gt;&lt;ZScale&gt;10000&lt;/ZScale&gt;&lt;MOrigin&gt;-100000&lt;/MOrigin&gt;&lt;MScale&gt;10000&lt;/MScale&gt;&lt;XYTolerance&gt;8.983152841195215e-09&lt;/XYTolerance&gt;&lt;ZTolerance&gt;0.001&lt;/ZTolerance&gt;&lt;MTolerance&gt;0.001&lt;/MTolerance&gt;&lt;HighPrecision&gt;true&lt;/HighPrecision&gt;&lt;LeftLongitude&gt;-180&lt;/LeftLongitude&gt;&lt;WKID&gt;4326&lt;/WKID&gt;&lt;LatestWKID&gt;4326&lt;/LatestWKID&gt;&lt;/GeographicCoordinateSystem&gt;</peXml></coordRef></DataProperties><SyncDate>20230412</SyncDate><SyncTime>14011500</SyncTime><ModDate>20230412</ModDate><ModTime>14014000</ModTime><scaleRange><minScale>150000000</minScale><maxScale>5000</maxScale></scaleRange><ArcGISProfile>ItemDescription</ArcGISProfile></Esri><mdChar><CharSetCd value="004"/></mdChar><mdContact><rpIndName>Jen Rozier</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><rpPosName>GIS Technician</rpPosName><role><RoleCd value="007"/></role></mdContact><mdContact><rpIndName>ROAD-MAP Team</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><role><RoleCd value="007"/></role><displayName>ROAD-MAP Team</displayName></mdContact><distInfo><distFormat><formatVer>ArcGIS 10.3</formatVer><formatName Sync="TRUE">Shapefile</formatName></distFormat><distTranOps><transSize Sync="TRUE">3.825</transSize></distTranOps></distInfo><dataIdInfo><idCitation><date><pubDate>2018-01-30T00:00:00</pubDate></date><citId><identCode>MAPadminunit2018</identCode></citId><resEd>1.0</resEd><citRespParty><rpIndName>ROAD-MAP Team</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><role><RoleCd value="007"/></role></citRespParty><citRespParty><rpIndName>Jen Rozier</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><rpPosName>GIS Technician</rpPosName><role><RoleCd value="007"/></role><displayName>Jen Rozier</displayName></citRespParty><resTitle Sync="TRUE">admin2023_0_MG_5K</resTitle><presForm><PresFormCd value="005" Sync="TRUE"/></presForm></idCitation><idPurp>This dataset contains the geometries of administrative units globally at level 0 created by MAP in 2023, aligned to the MAP 5K mastergrid land-sea border</idPurp><idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;This &lt;/SPAN&gt;&lt;SPAN&gt;is an updated version of MAP Admin 2022 and is based on a number of sources, including&lt;/SPAN&gt;&lt;SPAN /&gt;&lt;SPAN&gt;Global Administrative Unit Layers (GAUL&lt;/SPAN&gt;&lt;SPAN&gt;), Global Administrative Areas (GADM), and a number of country-specific &lt;/SPAN&gt;&lt;SPAN&gt;dataset&lt;/SPAN&gt;&lt;SPAN&gt;s &lt;/SPAN&gt;&lt;SPAN&gt;(see the attribute tables and credits below for full list of sources, and the separate metadata for more detailed information)&lt;/SPAN&gt;&lt;SPAN&gt;. &lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;This version has been aligned to the MAP "5K" (2.5 arcminute) mastergrid coastline template. Areas have been expanded into the land pixels and clipped from the sea, with "jagged-edge" borders to match the pixels. The process of converting the dataset to this 5K aligned version can cause some administrative units to drop out. Units will initially only be included if they cover the pixel cell centre. Attempts have been made to bring back in units that fall out at this stage, but at the 5K level, a significant number of units at lower admin levels may be too small to include and therefore this dataset may have fewer units than the non-aligned version.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN STYLE="font-weight:bold;"&gt;Overview:&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;The MAP Admin2022 admin0 level boundaries have been preserved in this dataset. Where subnational units have been found to be out-of-date and better geometries have been aquired, these have been added to the dataset and made to align to the admin0 boundaries by removing gaps and overlaps, thereby producing a topologically correct dataset. Admin0 is complete globally, but lower levels will only be populated for malaria-endemic countries, where available. If geometries are not available at a given admin level, the geometries of the parent admin level for that country have been included, but all units have been given a name of "Administrative unit not available" and an ID of 0. Attributes of parent units have been included at all levels, so that hierarchies can be determined.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;The 'ID' attribute fields are populated with the relevant unique fdef_id from the MAP database. The 'Code' fields &lt;/SPAN&gt;&lt;SPAN&gt;are &lt;/SPAN&gt;&lt;SPAN&gt;populated with values dependent on their source. For instance,&lt;/SPAN&gt;&lt;SPAN&gt;it will be a GAUL code if&lt;/SPAN&gt;&lt;SPAN&gt;a source of "GAUL" is given, if the source is a country's MOH it may be a health unit code, etc&lt;/SPAN&gt;&lt;SPAN&gt;, or these may be empty if the source has not provided any codes. The 'Type' &lt;/SPAN&gt;&lt;SPAN&gt;fields are&lt;/SPAN&gt;&lt;SPAN&gt;populated with the name of the admin unit type, according to the given source (e.g. State, City, Health Distritct). This column can also be used to filter out areas that are not administrative units (e.g. Water Body and Salt Flats)&lt;/SPAN&gt;&lt;SPAN&gt;and Disputed Territories.&lt;/SPAN&gt;&lt;/P&gt;&lt;UL STYLE="margin:0 0 0 0;padding:0 0 0 0;"&gt;&lt;LI&gt;&lt;P STYLE="margin:0 0 0 0;"&gt;&lt;SPAN STYLE="font-weight:bold;"&gt;The dataset includes:&lt;/SPAN&gt;&lt;/P&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;UL&gt;&lt;LI&gt;&lt;P&gt;&lt;SPAN&gt;&lt;SPAN&gt;Admin0 – Country&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;UL&gt;&lt;LI&gt;&lt;P&gt;&lt;SPAN&gt;Admin1 – Subnational e.g. State&lt;/SPAN&gt;&lt;SPAN&gt;/&lt;/SPAN&gt;&lt;SPAN&gt;Province&lt;/SPAN&gt;&lt;SPAN&gt;(where available)&lt;/SPAN&gt;&lt;/P&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;UL&gt;&lt;LI&gt;&lt;P&gt;&lt;SPAN&gt;Admin2 – Lower subnational e.g. &lt;/SPAN&gt;&lt;SPAN&gt;District/County (where available)&lt;/SPAN&gt;&lt;/P&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;UL&gt;&lt;LI&gt;&lt;P&gt;&lt;SPAN&gt;Admin3 - Lower subnational e.g. Ward/Village&lt;/SPAN&gt;&lt;SPAN&gt;(where available)&lt;/SPAN&gt;&lt;/P&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;Note: if a source of &lt;/SPAN&gt;&lt;SPAN&gt;"&lt;/SPAN&gt;&lt;SPAN&gt;MAP Admin 2013&lt;/SPAN&gt;&lt;SPAN&gt;"&lt;/SPAN&gt;&lt;SPAN&gt;is given, the source will be the same as it was in that dataset (i.e. either GUAL 2012 or country-specific MOH datasets), &lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs><idCredit>ALHASAN Systems Private Limited 2017
+Argentina Instituto Geográfico Nacional (IGN) 2015
+Badan Pusat Statistik (BPS) Indonesia 2020
+Bangladesh Bureau of Statistics 2015
+Bolivia Ministerio de Autonomías 2015
+Botswana Ministry of Health (MOH) and the World Health Organisation (WHO) 2020
+Brazil Instituto Brasileiro de Geografia e Estatística (IBGE) 2015
+Cambodia Department of Geography of the Ministry of Land Management, Urbanization and Construction (MLMUPC) 2014
+Cameroon Ministry of Health (MOH) 2017
+Clinton Health Access Initiative (CHAI)
+Colombia Sistema de Información Geográfica para la Planeación y el Ordenamiento Territorial Nacional (SIG-OT) 2009
+Dominican Republic Oficina Nacional de Estadística (ONE) 2010
+El Salvador Centro Nacional de Registros (CNR) 2012
+Ethiopia Central Statistics Agency (CSA) and Bureau of Finance and Economic Development (BoFED) 2020
+Global Administrative Areas (GADM v2.8)
+Global Administrative Areas (GADM v2.8) and the Institute for Health Metrics and Evaluation (IHME) Global Burden of Disease (GBD) 2019/2021
+Global Administrative Areas (GADM v3.6)
+Global Administrative Unit Layers (GAUL 2015) - FAO Geonetwork
+Geo-Referenced Infrastructure and Demographic Data for Development (GRID3) 2020
+Guatemala Instituto Geográfico Nacional (IGN) 2012
+Haiti Centre National de l'information Géo-Spatiale (CNIGS) 2013
+Honduras Sistema Nacional de Información Territorial (SINIT) 2001
+Institut Géographique du Burundi (IGEBU) &amp; Office for the Coordination of Humanitarian Affairs (OCHA) Burundi 2017/2020
+Institut Géographique National du Niger (IGNN) 2006 and Office for the Coordination of Humanitarian Affairs (OCHA) West and Central Africa (ROWCA) (2014/2015)
+Laos National Geographic Department (NGD) 2016
+Madagascar National Malaria Control Programme (NMCP) 2016
+MAP Admin 2013 (Global Administrative Unit Layers (GAUL2012) - FAO Geonetwork, Ministry of Health (MOH) - countries contributed)
+Mexico Instituto Nacional De Estadística y Geografía (INEGI) 2021
+ML Infomap 2022
+Myanmar Information Management Unit (MIMU) 2015
+Office for the Coordination of Humanitarian Affairs (OCHA) Ivory Coast (CI) 2018
+Pacific Disaster Centre VinAWARE 2015
+Panama GEORED Sistema de Información Geográfica Nacional 2010
+Référentiel Géographique Commun of the Democratic Republic of the Congo 2015
+Rwanda National Institute of Statistics (NISR) 2012
+Sierra Leone Directorate of Science Technology and Innovation (DSTI) 2020
+South African Municipal Demarcation Board 2016
+South Sudan Information Management Working Group (IMWG) 2021
+Sudan Information Management Working Group (IMWG) 2020
+Survey Department of Nepal 2020
+Tanzania National Bureau of Statistics (NBS) 2020
+Uganda Bureau of Statistics (UBOS) 2020
+United States Census Bureau (USCB) 2019
+United States Census Bureau (USCB) 2020
+Vanuatu Ministry of Health (MOH)
+Venezuela Instituto Nacional de Estadística (INE) 2021
+World Health Organisation (WHO)
+World Health Organisation (WHO) 2019
+World Health Organisation (WHO) 2020
+World Health Organisation (WHO) 2021
+World Health Organisation (WHO) Eastern Mediterranean Regional Office (EMRO) Regional Malaria Advisor
+World Health Organisation (WHO) Pan American Health Organisation (PAHO) Regional Office 2014
+World Health Organisation (WHO) Pan American Health Organisation (PAHO) Regional Office 2018
+World Health Organisation (WHO) South-East Asia Regional Office (SEARO)
+Zimbabwe National Statistics Agency (ZIMSTAT) 2018</idCredit><searchKeys><keyword>Adminunit; country boundaries;</keyword></searchKeys><resConst><SecConsts><class><ClasscationCd value="002"/></class></SecConsts></resConst><dataChar><CharSetCd value="004"/></dataChar><resMaint><maintFreq><MaintFreqCd value="009"/></maintFreq><maintCont><rpIndName>Jen Rozier</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><rpPosName>GIS Technician</rpPosName><role><RoleCd value="007"/></role><displayName>Jen Rozier</displayName><displayName>Jen Rozier</displayName><displayName>Jen Rozier</displayName></maintCont></resMaint><resConst><Consts><useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Non-commercial purposes&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit></Consts></resConst><idPoC><rpIndName>ROAD-MAP Team</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><role><RoleCd value="007"/></role><displayName>ROAD-MAP Team</displayName></idPoC><idPoC><rpIndName>Jen Rozier</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><rpPosName>GIS Technician</rpPosName><role><RoleCd value="007"/></role><displayName>Jen Rozier</displayName><displayName>Jen Rozier</displayName></idPoC><envirDesc Sync="TRUE"> Version 6.2 (Build 9200) ; Esri ArcGIS 10.8.1.14362</envirDesc><dataLang><languageCode value="eng" Sync="TRUE"/><countryCode value="GBR" Sync="TRUE"/></dataLang><spatRpType><SpatRepTypCd value="001" Sync="TRUE"/></spatRpType><dataExt><geoEle xmlns=""><GeoBndBox esriExtentType="search"><exTypeCode Sync="TRUE">1</exTypeCode><westBL Sync="TRUE">-180.000000</westBL><eastBL Sync="TRUE">180.000000</eastBL><northBL Sync="TRUE">83.625000</northBL><southBL Sync="TRUE">-90.000000</southBL></GeoBndBox></geoEle></dataExt><tpCat><TopicCatCd value="003"/></tpCat></dataIdInfo><mdMaint><maintFreq><MaintFreqCd value="009"/></maintFreq><maintCont><rpIndName>Jen Rozier</rpIndName><rpOrgName>Malaria Atlas Project, University of Oxford</rpOrgName><rpPosName>GIS Technician</rpPosName><role><RoleCd value="007"/></role><displayName>Jen Rozier</displayName><displayName>Jen Rozier</displayName></maintCont></mdMaint><dqInfo><dqScope><scpLvl><ScopeCd value="005"/></scpLvl></dqScope><dataLineage><statement>This is an updated version of MAP Admin2013. The MAP Admin2013 admin0 level boundaries have been preserved in this dataset. and where subnational units have been found to be out-of-date and better geometries have been aquired, these have been added to the dataset and made to align to the admin0 boundaries.</statement><dataSource><srcDesc>ALHASAN Systems Private Limited 2017
+Argentina Instituto Geográfico Nacional (IGN) 2015
+Bangladesh Bureau of Statistics 2015
+Bolivia Ministerio de Autonomías 2015
+Brazil Instituto Brasileiro de Geografia e Estatística (IBGE) 2015
+Cambodia Department of Geography of the Ministry of Land Management, Urbanization and Construction (MLMUPC) 2014
+Cameroon Ministry of Health (MoH) 2017
+Clinton Health Access Initiative (CHAI)
+Colombia Sistema de Información Geográfica para la Planeación y el Ordenamiento Territorial Nacional (SIG-OT) 2009
+Dominican Republic Oficina Nacional de Estadística (ONE) 2010
+El Salvador Centro Nacional de Registros (CNR) 2012
+Global Administrative Areas (GADM v2.8)
+Global Administrative Unit Layers (GAUL 2015) - FAO Geonetwork
+Guatemala Instituto Geográfico Nacional (IGN) 2012
+Haiti Centre National de l'information Géo-Spatiale (CNIGS) 2013
+Honduras Sistema Nacional de Información Territorial (SINIT) 2001
+Institut Géographique du Burundi (IGEBU) &amp; Office for the Coordination of Humanitarian Affairs (OCHA) Burundi 2017
+Institut Géographique National du Niger (IGNN) 2006
+Intergovernmental Authority on Development (IGAD) Drought Disaster Resilience &amp; Sustainability Initiative (IDDRSI) 2016
+Kenya Independent Electoral and Boundaries Commission (IEBC) 2012
+Laos National Geographic Department (NGD) 2016
+Madagascar National Malaria Control Programme (NMCP) 2016
+Mali Ministry of Health (MoH) 2014
+MAP Admin 2013 (Global Administrative Unit Layers (GAUL2012) - FAO Geonetwork, Ministry of Health (MoH) - countries contibuted)
+Mexico Instituto Nacional De Estadística y Geografía (INEGI) 2016
+Myanmar Information Management Unit (MIMU) 2015
+Pacific Disaster Centre VinAWARE 2015
+Panama GEORED Sistema de Información Geográfica Nacional 2010
+Peru Instituto Nacional de Estadística e Informática (INEI) 2007
+Référentiel Géographique Commun of the Democratic Republic of the Congo 2015
+Rwanda National Institute of Statistics (NISR) 2012
+South African Municipal Demarcation Board 2011
+Sudan Information Management Working Group (IMWG) 2017
+Tanzania National Bureau of Statistics (NBS) 2012
+Vanuatu Ministry of Health (MoH)
+World Health Organisation (WHO)
+World Health Organisation (WHO) Eastern Mediterranean Regional Office (EMRO) Regional Malaria Advisor
+World Health Organisation (WHO) Pan American Health Organisation (PAHO) Regional Office 2014
+World Health Organisation (WHO) South-East Asia Regional Office (SEARO)</srcDesc><srcMedName><MedNameCd value="015"/></srcMedName></dataSource></dataLineage></dqInfo><eainfo><detailed Name="admin2023_0_MG_5K"><enttyp><enttypl Sync="TRUE">admin2023_0_MG_5K</enttypl><enttypt Sync="TRUE">Feature Class</enttypt><enttypc Sync="TRUE">249</enttypc><enttypd>The feature class contains data for adminitritive unit boundaries</enttypd><enttypds>MAP</enttypds></enttyp><attr><attrlabl Sync="TRUE">FID</attrlabl><attalias Sync="TRUE">FID</attalias><attrtype Sync="TRUE">OID</attrtype><attwidth Sync="TRUE">4</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef Sync="TRUE">Internal feature number.</attrdef><attrdefs Sync="TRUE">Esri</attrdefs><attrdomv><udom Sync="TRUE">Sequential unique whole numbers that are automatically generated.</udom></attrdomv><attrdomv><rdom><rdommin>1</rdommin><rdommax>2147483647</rdommax></rdom></attrdomv></attr><attr><attrlabl Sync="TRUE">Shape</attrlabl><attalias Sync="TRUE">Shape</attalias><attrtype Sync="TRUE">Geometry</attrtype><attwidth Sync="TRUE">0</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef Sync="TRUE">Feature geometry.</attrdef><attrdefs Sync="TRUE">Esri</attrdefs><attrdomv><udom Sync="TRUE">Coordinates defining the features.</udom></attrdomv></attr><attr><attrlabl Sync="TRUE">ISO</attrlabl><attalias Sync="TRUE">ISO</attalias><attrtype Sync="TRUE">String</attrtype><attwidth Sync="TRUE">3</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The ISO-3 code of the country.</attrdef></attr><attr><attrlabl Sync="FALSE">Admn_Level</attrlabl><attalias Sync="TRUE">Admn_Level</attalias><attrtype Sync="TRUE">Integer</attrtype><attwidth Sync="TRUE">10</attwidth><atprecis Sync="TRUE">10</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The level of the administrative units.</attrdef><attrdefs>MAP</attrdefs><attrdomv><udom>Use level 0,1,2, or 3 to describe the data level.</udom></attrdomv></attr><attr><attrlabl Sync="TRUE">Name_0</attrlabl><attalias Sync="TRUE">Name_0</attalias><attrtype Sync="TRUE">String</attrtype><attwidth Sync="TRUE">254</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The name of the admin0 unit</attrdef></attr><attr><attrlabl Sync="TRUE">ID_0</attrlabl><attalias Sync="TRUE">ID_0</attalias><attrtype Sync="TRUE">Integer</attrtype><attwidth Sync="TRUE">10</attwidth><atprecis Sync="TRUE">10</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The unique ID of the admin0 unit. This is equal to the relvant fdef_id in the MAP database.</attrdef></attr><attr><attrlabl Sync="TRUE">Code_0</attrlabl><attalias Sync="TRUE">Code_0</attalias><attrtype Sync="TRUE">String</attrtype><attwidth Sync="TRUE">20</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The code of the admin0 unit. This will only be populated if a code is provided by the data source.</attrdef></attr><attr><attrlabl Sync="TRUE">Type_0</attrlabl><attalias Sync="TRUE">Type_0</attalias><attrtype Sync="TRUE">String</attrtype><attwidth Sync="TRUE">100</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The type of admin0 level unit.</attrdef></attr><attr><attrlabl Sync="TRUE">Source</attrlabl><attalias Sync="TRUE">Source</attalias><attrtype Sync="TRUE">String</attrtype><attwidth Sync="TRUE">254</attwidth><atprecis Sync="TRUE">0</atprecis><attscale Sync="TRUE">0</attscale><attrdef>The source of the geometry.</attrdef></attr><attr><attrlabl Sync="TRUE">area_id</attrlabl><attalias Sync="TRUE">area_id</attalias><attrtype Sync="TRUE">Integer</attrtype><attwidth Sync="TRUE">10</attwidth><atprecis Sync="TRUE">10</atprecis><attscale Sync="TRUE">0</attscale></attr></detailed></eainfo><mdLang><languageCode value="eng" Sync="TRUE"/><countryCode value="GBR" Sync="TRUE"/></mdLang><mdHrLv><ScopeCd value="005" Sync="TRUE"/></mdHrLv><mdHrLvName Sync="TRUE">dataset</mdHrLvName><refSysInfo><RefSystem><refSysID><identCode code="4326" Sync="TRUE"/><idCodeSpace Sync="TRUE">EPSG</idCodeSpace><idVersion Sync="TRUE">6.14(3.0.1)</idVersion></refSysID></RefSystem></refSysInfo><spatRepInfo><VectSpatRep><geometObjs Name="admin2023_0_MG_5K"><geoObjTyp><GeoObjTypCd value="002" Sync="TRUE"/></geoObjTyp><geoObjCnt Sync="TRUE">249</geoObjCnt></geometObjs><topLvl><TopoLevCd value="001" Sync="TRUE"/></topLvl></VectSpatRep></spatRepInfo><spdoinfo><ptvctinf><esriterm Name="admin2023_0_MG_5K"><efeatyp Sync="TRUE">Simple</efeatyp><efeageom code="4" Sync="TRUE"/><esritopo Sync="TRUE">FALSE</esritopo><efeacnt Sync="TRUE">249</efeacnt><spindex Sync="TRUE">FALSE</spindex><linrefer Sync="TRUE">FALSE</linrefer></esriterm></ptvctinf></spdoinfo><mdDateSt Sync="TRUE">20230412</mdDateSt><Binary><Thumbnail><Data EsriPropertyType="PictureX">/9j/4AAQSkZJRgABAQEAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0a
+HBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIy
+MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCACFAMgDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iii
+gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooqjFqto7y
+I80cbJI0eGbGSCQcZ+lFwL1FUYNUhukL2ySSoDtLDA59MEgg+xAp5vgr7Wt5hwTnAOfwBJ7is/bU
+725kOzLdFZGoXl7IixWdvNGWJDSkLleOwOf1H0Brl2Gs7JBc3t8skmYygjkORjOFwu0njrx39xS9
+vT7hZneSTRQjMsiID3ZgKiF/Zlygu4N46r5gzXmr6VfS3M0zG9VdmSZI2Z1Un/aA3Hp9fTgmrOjw
+R2YjlmiL2sqgAqSvlydACyg5O3sTgHPHeh1Vsgsegf2jZb9n2y33dMeauf50x9W06PO6+tsg4wJQ
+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
+BRRRQB//2Q==</Data></Thumbnail></Binary></metadata>

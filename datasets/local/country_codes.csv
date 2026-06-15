@@ -1,0 +1,98 @@
+﻿DHS_CODE,ISO2,ISO3,Country
+AF,AF,AFG,Afghanistan
+AL,AL,ALB,Albania
+AO,AO,AGO,Angola
+AM,AM,ARM,Armenia
+AZ,AZ,AZE,Azerbaijan
+BD,BD,BGD,Bangladesh
+BJ,BJ,BEN,Benin
+BO,BO,BOL,Bolivia
+BT,BW,BWA,Botswana
+BR,BR,BRA,Brazil
+BF,BR,BFA,Burkina Faso
+BU,BI,BDI,Burundi
+KH,KH,KHM,Cambodia
+CM,CM,CMR,Cameroon
+CV,CV,CPV,Cape Verde
+CF,CF,CAF,Central African Republic
+TD,TD,TCD,Chad
+CO,CO,COL,Colombia
+KM,KM,COM,Comoros
+CG,CG,COG,Congo
+CD,CD,COD,Democratic Republic of Congo
+CD,CD,COD,Congo Democratic Republic
+CI,CI,CIV,Cote d'Ivoire
+NONE,DJ,DJI,Djibouti
+DR,DO,DOM,Dominican Republic
+EC,EC,ECU,Ecuador
+EG,EG,EGY,Egypt
+ES,SV,SLV,El Salvador
+EK,GQ,GNQ,Equatorial Guinea
+ER,ER,ERI,Eritrea
+ET,ET,ETH,Ethiopia
+GA,GA,GAB,Gabon
+GM,GM,GMB,Gambia
+GH,GH,GHA,Ghana
+GU,GT,GTM,Guatemala
+GN,GN,GIN,Guinea
+GW,GW,GNB,Guinea-Bissau
+GY,GY,GUY,Guyana
+HT,HT,HTI,Haiti
+HN,HN,HND,Honduras
+IA,IN,IND,India
+ID,ID,IDN,Indonesia
+JO,JO,JOR,Jordan
+KK,KZ,KAZ,Kazakhstan
+KE,KE,KEN,Kenya
+KY,KG,KGZ,Kyrgyz Republic
+LA,LA,LAO,Lao People's Democratic Republic
+LS,LS,LSO,Lesotho
+LB,LR,LBR,Liberia
+MD,MG,MDG,Madagascar
+MW,MW,MWI,Malawi
+MV,MV,MDV,Maldives
+ML,ML,MLI,Mali
+MR,MR,MRT,Mauritania
+MX,MX,MEX,Mexico
+MB,MD,MDA,Moldova
+MA,MA,MAR,Morocco
+MZ,MZ,MOZ,Mozambique
+MM,MM,MMR,Myanmar
+NM,NA,NAM,Namibia
+NP,NP,NPL,Nepal
+NC,NI,NIC,Nicaragua
+NI,NE,NER,Niger
+NG,NG,NGA,Nigeria
+PK,PK,PAK,Pakistan
+PG,PG,PNG,Papua New Guinea
+PY,PY,PRY,Paraguay
+PE,OE,PER,Peru
+PH,PH,PHL,Philippines
+RW,RW,RWA,Rwanda
+WS,WS,WSM,Samoa
+ST,ST,STP,Sao Tome and Principe
+SN,SN,SEN,Senegal
+SL,SL,SLE,Sierra Leone
+NONE,SO,SOM,Somalia
+ZA,ZA,ZAF,South Africa
+NONE,SS,SSD,South Sudan
+LK,LK,LKA,Sri Lanka
+SD,SD,SDN,Sudan
+SZ,SZ,SWZ,Eswatini
+SZ,SZ,SWZ,Swaziland
+TJ,SZ,TJK,Tajikistan
+TZ,TZ,TZA,Tanzania
+TH,TH,THA,Thailand
+TL,TL,TLS,Timor-Leste
+TG,TG,TGO,Togo
+TT,TT,TTO,Trinidad and Tobago
+TN,TN,TUN,Tunisia
+TR,TR,TUR,Turkey
+TM,TM,TKM,Turkmenistan
+UG,UG,UGA,Uganda
+UA,UA,UKR,Ukraine
+UZ,UZ,UZB,Uzbekistan
+VN,VN,VNM,Vietnam
+YE,YE,YEM,Yemen
+ZM,ZM,ZMB,Zambia
+ZW,ZW,ZWE,Zimbabwe
