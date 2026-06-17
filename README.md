@@ -18,11 +18,10 @@ medRxiv 2025.09.04.25335145; doi: https://doi.org/10.1101/2025.09.04.25335145
 Eugene Tan, Mauricio van den Berg, Adam Saddler, Camilo Vargas, Daniel J. Weiss, Amelia Bertozzi-Villa, Samir Bhatt, Tasmin L. Symons, Peter W. Gething
 medRxiv 2025.11.25.25341025; doi: https://doi.org/10.1101/2025.11.25.25341025
 
-Future updates incoming will include a full how-to-use documentation for others bringing their own data. Currently WIP, but will eventually contain information on the following:
-- How-to-use guide
-- Mathematical justification and code details
-- Required input data formats and standards
-- Outstanding code issues
+For each of the following information to run the model, please refer to the attached documentation or repository info:
+- How-to-use guide (see "Running the Demo" section)
+- Mathematical justification and code details (provided in the above preprint papers. SNF details the first, spatial in the second)
+- Require dataset formats (see format of inputs in the ``datasets`` directory, and also the configuration files)
 
 ## Repository Structure
 
