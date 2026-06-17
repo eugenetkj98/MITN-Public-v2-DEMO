@@ -52,41 +52,21 @@ julia --threads=$DEFAULT_NUM_THREADS "scripts_test/Summary SNF Multitype Outputs
 echo "Step 2.5: Multitype posterior sampling for Distribution"
 julia --threads=$DEFAULT_NUM_THREADS "scripts_test/Summary SNF Multitype Outputs/SNF_multitype_netcrop_posterior.jl" | tee -a outputs.txt
 
-echo "Step 3: Prepare covariate data for spatial disaggregation"
-echo "Step 3.1: Extract covariate data from rasters"
-julia --threads=$DEFAULT_NUM_THREADS "scripts_test/DataProcessing/Spatial Disaggregation/spatial_prep_hh_data.jl" | tee -a outputs.txt
-echo "Step 3.2: Deal with collinearities"
-julia --threads=$DEFAULT_NUM_THREADS "scripts_test/DataProcessing/Spatial Disaggregation/spatial_prep_pca_collin.jl" | tee -a outputs.txt
-echo "Completed covariate data prep."
-
-echo "Step 4: Run INLA to regress INLA models and sample NPC and Access deviation rasters"
-echo "Step 4.1: Train INLA NPC model"
-Rscript "scripts_test/INLA/INLA_regression_npc.R"
-echo "Step 4.2: Train INLA Access/Deployment model"
-Rscript "scripts_test/INLA/INLA_regression_deployment.R"
-echo "Step 4.3: Train INLA Use model"
-Rscript "scripts_test/INLA/INLA_regression_use.R"
-echo "Completed INLA model regression for NPC, access/deployment and use."
-echo "Step 4.4: Beginning posterior sampling for mean NPC and Access deviation  rasters"
-Rscript "scripts_test/INLA/vis_models_npc.R"
-echo "Sampled NPC deviation Rasters."
-Rscript "scripts_test/INLA/vis_models_deployment.R"
-echo "Sampled Access/deployment deviation Rasters."
-Rscript "scripts_test/INLA/vis_models_use.R"
-echo "Sampled use deviation Rasters."
+echo "Step 2.6: Multitype posterior sampling for Net Age"
+julia --threads=$DEFAULT_NUM_THREADS "scripts_test/DataProcessing/Subnational SNF/extract_netage_timeseries.jl" | tee -a outputs.txt
 
 echo "Step 5: Construct final rasters"
 echo "Step 5.1: Generate raster samples"
-julia --threads-$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/generate_final_rasters_samples.jl" | tee -a outputs.txt
+julia --threads=$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/generate_final_rasters_samples.jl" | tee -a outputs.txt
 echo "Constructed raster samples."
 echo "Step 5.2: Generate raster means"
-julia --threads-$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_mean_rasters.jl" | tee -a outputs.txt
+julia --threads=$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_mean_rasters.jl" | tee -a outputs.txt
 echo "Constructed raster means."
 echo "Step 5.3: Generate raster uncertainties"
-julia --threads-$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_uncertainty_rasters.jl" | tee -a outputs.txt
+julia --threads=$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_uncertainty_rasters.jl" | tee -a outputs.txt
 echo "Constructed raster uncertainties."
 echo "Step 5.4: Generate raster uncertainties"
-julia --threads-$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_annual_aggregate_rasters.jl" | tee -a outputs.txt
+julia --threads=$DEFAULT_NUM_THREADS "scripts_test/RasterMaps/samples_based_run/calculate_annual_aggregate_rasters.jl" | tee -a outputs.txt
 echo "Constructed annual rasters."
 
 echo "COMPLETED MITN ANALYSIS :D"

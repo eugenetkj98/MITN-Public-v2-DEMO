@@ -47,7 +47,7 @@ pop_dir = POPULATION_RASTER_DIR
 # Region boundaries
 admin0_shapes_geoIO = GeoIO.load(ADMIN0_SHAPEFILE)
 admin1_shapes_geoIO = GeoIO.load(ADMIN1_SHAPEFILE)
-admin2_shapes_geoIO = GeoIO.load(ADMIN2_SHAPEFILE)
+# admin2_shapes_geoIO = GeoIO.load(ADMIN2_SHAPEFILE)
 
 # INLA Spatial Disaggregation survey data
 survey_data_dir = OUTPUT_DATAPREP_DIR
